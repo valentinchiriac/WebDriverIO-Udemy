@@ -315,7 +315,7 @@ exports.config = {
     const reportError = new Error("Could not generate Allure report");
     const generation = allure(["generate", "allure-results", "--clean"]);
     return new Promise((resolve, reject) => {
-      const generationTimeout = setTimeout(() => reject(reportError), 8000);
+      const generationTimeout = setTimeout(() => reject(reportError), 60000);
 
       generation.on("exit", function (exitCode) {
         clearTimeout(generationTimeout);
