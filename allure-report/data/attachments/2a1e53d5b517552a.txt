@@ -1,1 +1,0 @@
-TypeError: element.waitForDisplay is not a function

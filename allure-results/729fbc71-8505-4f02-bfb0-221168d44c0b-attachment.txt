@@ -1,0 +1,2 @@
+stale element reference: WebDriverError: stale element reference: stale element not found
+  (Session info: chrome=143.0.7499.147) when running "element/f.F2FC712C7A720FBE9514988A57E69751.d.E44C6BF6CC166FCA1C533FCFA058D836.e.52/text" with method "GET"
